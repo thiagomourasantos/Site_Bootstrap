@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volt Hardware - Produtos</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .filter-group .form-check-input {
+            background-color: #333;
+            border-color: #0d6efd;
+        }
+        .filter-group .form-check-input:checked {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+        }
+    </style>
+</head>
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fst-italic" href="index.html">
+                <i class="bi bi-lightning-fill text-primary"></i> VOLT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuVolt">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuVolt">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="produtos.html">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+                <div class="d-flex gap-3 ms-4">
+                    <a href="#" class="text-light"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid my-5">
+        <div class="row">
+            
+            <div class="col-lg-3 col-md-4 mb-4">
+                <h3 class="mb-4 border-start border-4 border-primary ps-3">Filtros</h3>
+                
+                <div class="mb-4 p-3 bg-black rounded border border-secondary filter-group">
+                    <h5 class="text-primary mb-3">Categoria</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="gpu">
+                        <label class="form-check-label" for="gpu">Placas de Vídeo</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="cpu">
+                        <label class="form-check-label" for="cpu">Processadores</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="perifericos">
+                        <label class="form-check-label" for="perifericos">Periféricos</label>
+                    </div>
+                </div>
+
+                <div class="mb-4 p-3 bg-black rounded border border-secondary filter-group">
+                    <h5 class="text-primary mb-3">Fabricante</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="nvidia">
+                        <label class="form-check-label" for="nvidia">Nvidia</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="amd">
+                        <label class="form-check-label" for="amd">AMD</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="intel">
+                        <label class="form-check-label" for="intel">Intel</label>
+                    </div>
+                </div>
+                
+                <div class="d-grid mt-4">
+                    <button class="btn btn-primary fw-bold">APLICAR FILTROS</button>
+                </div>
+            </div>
+
+            <div class="col-lg-9 col-md-8">
+                <h2 class="mb-4">Hardware e Periféricos</h2>
+                
+                <div class="row">
+                    
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-primary h-100 text-light shadow-lg">
+                            <img src="img/rtx5090.webp" class="card-img-top p-3" alt="Placa de Vídeo RTX 4090">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">RTX 5090 - Gigabyte</h5>
+                                <p class="card-text text-secondary mb-1 small">Placa de Vídeo - 32GB GDDR7</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 10.999,00</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/i9.webp" class="card-img-top p-3" alt="Processador Intel i9">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Intel Core i9-14900K</h5>
+                                <p class="card-text text-secondary mb-1 small">Processador - 24 Cores / 32 Threads</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 3.999,00</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/teclaco logiitech pro.jpg" class="card-img-top p-3" alt="Teclado Gamer Mecânico">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Teclado Logitech G Pro</h5>
+                                <p class="card-text text-secondary mb-1 small">Switch Tátil - Iluminação RGB</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 799,00</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/monitor samsung.webp" class="card-img-top p-3" alt="Monitor Gamer Samsung">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Monitor Samsung 27"</h5>
+                                <p class="card-text text-secondary mb-1 small">240Hz, 1ms, Painel IPS Curvo</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 2.499,00</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/Mouse G Pro X Superlight.webp" class="card-img-top p-3" alt="Mouse Gamer">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Mouse G Pro X Superlight</h5>
+                                <p class="card-text text-secondary mb-1 small">Sem fio - Sensor Hero 25K</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 899,00</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/Headset HyperX Cloud II.webp" class="card-img-top p-3" alt="Headset Gamer">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Headset HyperX Cloud II</h5>
+                                <p class="card-text text-secondary mb-1 small">Som Surround 7.1 - Drivers 53mm</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 549,90</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/SSD Kingston Fury 1TB.webp" class="card-img-top p-3" alt="SSD NVMe">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">SSD Kingston Fury 1TB</h5>
+                                <p class="card-text text-secondary mb-1 small">NVMe M.2 - Leitura 7300MB/s</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 649,90</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-md-4 col-sm-6 mb-4">
+                        <div class="card bg-black border-secondary h-100 text-light">
+                            <img src="img/Memória Corsair 32GB.webp" class="card-img-top p-3" alt="Memória RAM RGB">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Memória Corsair 32GB</h5>
+                                <p class="card-text text-secondary mb-1 small">DDR5 6000MHz - RGB Vengeance</p>
+                                <p class="fs-4 fw-bolder text-success mt-2">R$ 1.299,90</p>
+                                <a href="#" class="btn btn-primary mt-auto">Comprar <i class="bi bi-cart-fill"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> </div> </div>
+    </main>
+
+    <footer class="bg-black text-center py-4 border-top border-secondary mt-auto">
+        <p class="mb-0 text-secondary">&copy; 2025 Volt Hardware. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

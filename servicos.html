@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volt Hardware - Serviços</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-dark text-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fst-italic" href="index.html">
+                <i class="bi bi-lightning-fill text-primary"></i> VOLT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuVolt">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuVolt">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+                <div class="d-flex gap-3 ms-4">
+                    <a href="#" class="text-light"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="text-center mb-5 fw-bold"><span class="text-primary">Nossos</span> Serviços</h1>
+
+        <div class="row mb-5">
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black border-primary h-100 text-light">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-pc-display h1 text-primary"></i>
+                        <h3 class="card-title mt-3">Montagem de PC</h3>
+                        <p class="card-text">Montagem profissional com cable management impecável e testes de estresse.</p>
+                        <button class="btn btn-outline-primary mt-2">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black border-primary h-100 text-light">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-tools h1 text-primary"></i>
+                        <h3 class="card-title mt-3">Manutenção</h3>
+                        <p class="card-text">Limpeza completa, troca de pasta térmica e diagnóstico de hardware.</p>
+                        <button class="btn btn-outline-primary mt-2">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card bg-black border-primary h-100 text-light">
+                    <div class="card-body text-center p-4">
+                        <i class="bi bi-cpu h1 text-primary"></i>
+                        <h3 class="card-title mt-3">Consultoria</h3>
+                        <p class="card-text">Ajuda para escolher as melhores peças compatíveis com seu orçamento.</p>
+                        <button class="btn btn-outline-primary mt-2">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <h2 class="mb-4 text-primary border-start border-4 border-light ps-3">Dúvidas Frequentes</h2>
+            
+            <div class="accordion" id="accordionFAQ">
+                <div class="accordion-item bg-dark border-secondary">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button bg-black text-light collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            Como funciona a Consultoria de Hardware?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body text-light">
+                            Nossos especialistas analisam seu orçamento e objetivos para recomendar as melhores peças, garantindo compatibilidade total.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-dark border-secondary mt-3">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button bg-black text-light collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            Qual o prazo para limpeza completa do PC?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body text-light">
+                            O serviço padrão leva de 2 a 3 dias úteis. Para Water Coolers custom, o prazo pode variar.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-center py-4 border-top border-secondary mt-auto">
+        <p class="mb-0 text-secondary">&copy; 2025 Volt Hardware. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
